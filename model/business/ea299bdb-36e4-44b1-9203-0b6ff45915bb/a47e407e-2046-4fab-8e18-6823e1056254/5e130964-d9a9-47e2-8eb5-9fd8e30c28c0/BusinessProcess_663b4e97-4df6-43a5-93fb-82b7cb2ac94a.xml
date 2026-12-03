@@ -24,4 +24,7 @@
   <properties
       key="Betreft"
       value="Referentie"/>
+  <properties
+      key="EPV"
+      value="Ja"/>
 </archimate:BusinessProcess>

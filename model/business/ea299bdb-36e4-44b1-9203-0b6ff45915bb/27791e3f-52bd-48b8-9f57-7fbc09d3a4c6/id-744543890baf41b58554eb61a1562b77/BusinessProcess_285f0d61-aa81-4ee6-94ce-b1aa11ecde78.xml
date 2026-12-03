@@ -21,4 +21,7 @@
   <properties
       key="Betreft"
       value="Schets"/>
+  <properties
+      key="EPV"
+      value="Ja"/>
 </archimate:BusinessProcess>
